@@ -10,7 +10,7 @@ It’s a **mini blog application** built with a modular architecture featuring *
 ## 🚀 Features
 
 * 🔐 **Authentication Module** — JWT-based authentication with guards and custom decorators
-* 👤 **User Module** — Handles user registration and management
+* 👤 **User Module** — Handles user registration and management and profile 
 * 📝 **Post Module** — Enables users to create, update, and manage blog posts
 * 🧩 **Modular Architecture** — Each feature is encapsulated in its own module
 * 🧾 **Validation & DTOs** — Type-safe data transfer using `class-validator` and `class-transformer`
@@ -26,7 +26,7 @@ It’s a **mini blog application** built with a modular architecture featuring *
 * **Authentication:** JWT & Passport
 * **Validation:** class-validator
 * **Environment Management:** @nestjs/config
-* **Testing:** Jest & Supertest
+* **Testing:** Jest & Super test for testing 
 
 ---
 
